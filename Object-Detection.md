@@ -73,9 +73,9 @@ Faster-CNN 의 궁극적인 목적은 Resion proposal network 와 Fast R-CNN obj
 RPN 을 training 한 후 이를 이용하여 Fast R-CNN 을 training 한다. 이후 Fast R-CNN 에 의해 tuned 된 network 는 RPN 을 intialize 하는대에 이용되는 방식으로 반복된다.
 
 RPN 
-  - k 개 anchor boxes ex) 9개
-  - 2k(존재한다/안한다) score classification layer
-  - 4k(x, y, width, height) coordinates regression layer
+* k 개 anchor boxes ex) 9개
+* 2k(존재한다/안한다) score classification layer
+* 4k(x, y, width, height) coordinates regression layer
 
 특정 anchor에 positive label이 할당되는 데에는 다음과 같은 기준이 있다.
 
