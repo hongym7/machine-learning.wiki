@@ -1,7 +1,5 @@
-Welcome to the machine-learning wiki!
-# CNN
 
-CNN (Convolutional Neural Network)
+# CNN (Convolutional Neural Network)
 
 패딩
 
