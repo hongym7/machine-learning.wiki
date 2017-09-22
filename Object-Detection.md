@@ -61,3 +61,9 @@ SPP-Net에서는 이러한 구조적 순서 변화를 통해 인위적인 image 
   Bounding box locations
 
 문제점 : Test-time 중 Selective Search 시간이 오래 걸린다. 2초. 기존 R-CNN에서는 큰 비중이 아니었지만, 속도가 빨라진 현재 Fast R-CNN에서는 큰 비중을 차지한다. Selective Search 는 GPU가 아닌 CPU에서 돈다.
+
+
+***
+
+# Faster R-CNN
+(RPN(Region Proposal Network) + Fast R-CNN)
