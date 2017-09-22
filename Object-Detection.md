@@ -31,3 +31,14 @@ A : 성능이 더 좋았기 때문에
 
 
 # SPP-Net (Spatial Pyramid Pooling)
+
+
+나는 Multiple-Object Detection을 하려고 한다. R-CNN을 쓰려고 보니, Input image에서 Object 후보들을 찾는 것 까지는 좋은데, 이들을 Conv layer의 Input size로 Warp할때 정보왜곡현상이 생긴다는 점이 마음에 들지 않았다. 그런데 잘 생각해보니 Input image를 굳이 먼저 자르지 않더라도 Conv layer에서 이미지를 여러개의 filter로 잘라서 Feature Extracting을 수행한다. 즉, Conv layer에서 Cropping과 Warping의 기능을 할 수 있을 것 같다. 그래서 다음과 같이 순서를 바꿔보았다.
+
+
+전체 Input image를 Conv layer에 넣고 Feature를 추출한 후, 검출된 Feature들을 SPP-layer에 입력한다. 그리고 그 결과를 Fully-Connected layer의 입력으로 사용한다.
+
+SPP-Net에서는 이러한 구조적 순서 변화를 통해 인위적인 image crop이나 warp을 통한 정보손실을 막을 수 있었고, R-CNN과 달리 CNN 연산이 한번만 요구되므로 속도도 훨씬 빨라질 수 있었다.
+
+
+
