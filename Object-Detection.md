@@ -1,3 +1,6 @@
+![네트워크 구조](https://mblogthumb-phinf.pstatic.net/MjAxNzA1MjRfMTUx/MDAxNDk1NTc3Nzc0Njkx.8puVyiN2JxwRfRHXTqfADa756daU1Lot-4KRIJf3iEgg.qxH477ZyCiwJBznmgKlnpVrrDGqezGVcHhvQH5-hBwUg.PNG.sogangori/multitask_cascase_vs_joint_learning.png?type=w2)
+
+
 
 # CNN (Convolutional Neural Network)
 
