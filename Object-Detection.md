@@ -79,12 +79,11 @@ RPN
 * k 개 anchor boxes ex) 9개
 * 2k(존재한다/안한다) score classification layer
 * 4k(x, y, width, height) coordinates regression layer
+* FCN (Fully Convolution Network)
 
 특정 anchor에 positive label이 할당되는 데에는 다음과 같은 기준이 있다.
-
-가장 높은 Intersection-over-Union(IoU)을 가지고 있는 anchor.
-
-IoU > 0.7 을 만족하는 anchor.
+* 가장 높은 Intersection-over-Union(IoU)을 가지고 있는 anchor.
+* IoU > 0.7 을 만족하는 anchor.
 
 비교결과
 Fast R-CNN : 198 ms
